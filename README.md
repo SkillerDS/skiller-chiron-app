@@ -18,6 +18,15 @@ Windows 10 or 11, 64 bit. No administrator needed.
 - **Clips** – your good runs as videos, recorded with OBS
 - **Setups** – crosshair, sounds, theme and sensitivity, switched with one click
 
+## For coaches
+
+CHIRON has tools for coaching built in. Turn them on in the settings under App, "Coach tools".
+
+- **Students** – their ranks and progress, and who needs you right now
+- **Plans** – put scenarios together and send them as a message, they tick themselves off while your student plays
+- **Reports** – your student sends one back, and you see what got better and what is stuck
+- **Documents** – their ranks and progress are filled in for you, export as Word or Markdown
+
 ## Good to know
 
 - Your runs, settings and clips stay on your PC. The app goes online for benchmarks, leaderboards,
